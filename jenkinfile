@@ -5,7 +5,7 @@ pipeline{
     
        
         steps{
-            echo "cloning the code to local"
+            echo "This is my pipeline"
             git credentialsId: 'github', url: 'https://github.com/Sriraksha-H/Mynewgitprojet.git'
         }
         }
